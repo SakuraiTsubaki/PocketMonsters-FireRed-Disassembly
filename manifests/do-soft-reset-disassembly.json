@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "axis": "Disassembly",
+  "game": "FireRed",
+  "function": "DoSoftReset",
+  "origin_reference": "bpr-j-rev0-retail",
+  "release_count": 8,
+  "generator": {
+    "repository": "SakuraiTsubaki/Disassembly",
+    "tool": "tools/catalog_gba_do_soft_reset.py",
+    "tool_sha256": "60b215ab8d0a1aba543a51764de8a3311a13c2d982db4b56afd63af9ae5c17a7"
+  },
+  "outputs": [
+    {
+      "path": "src/do_soft_reset.s",
+      "sha256": "d0f8c25cba0e45ee530fa98bca193fd7a60d020810c4871d928d6181669c36aa"
+    },
+    {
+      "path": "analysis/firered-global-release-catalog.json",
+      "sha256": "ba163dada53688a07d259b07b6a4a4d53d9a7b9e5cc75311d5ea0e22de745bb2"
+    },
+    {
+      "path": "analysis/bpr-j-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "c28d56204d1d45bc4a0e80b30c7a6de12e259c63f2269328ddf61f490183ed64"
+    },
+    {
+      "path": "analysis/bpr-j-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "ad9c02b6d9a2b2186394a16e38b336c16e61e3c5298af94aa9702e0aaa7da164"
+    },
+    {
+      "path": "analysis/bpr-j-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "c53f0498a4c5bbd055fb694a5429551831722f66462387be737250685f87be80"
+    },
+    {
+      "path": "analysis/bpr-j-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "24ebaac09e21c5cb88b390715cd465c5c918ee325caeb7fa0791aa054c0033c7"
+    },
+    {
+      "path": "analysis/bpr-e-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "87b30a3869816a561d6ef7f2d3eb486f2cfdcc4dd079b1089cce294a0270705a"
+    },
+    {
+      "path": "analysis/bpr-e-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "7da7cd3275e98ce17cfe7e6e8385034be20ffcd703c4a8b3881d4d289f71f53b"
+    },
+    {
+      "path": "analysis/bpr-e-rev1-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "29c30195ceafb0fae2c9a1dc6f1e6a68ee359c1021379fde3ce5762e0f2d3fc0"
+    },
+    {
+      "path": "analysis/bpr-e-rev1-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "ae1c9186c08978360cb604d23a2cf9326c93dc7c3c2d406ba07ab57eebb366ab"
+    },
+    {
+      "path": "analysis/bpr-d-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "d5cd64067c7bfbd1c7ea24291f2f9998edf5c2dbf03dade41a6e0553c61ae8ca"
+    },
+    {
+      "path": "analysis/bpr-d-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "82de0e3d6cf2474c56c7f2624e2c1e73d81a9e4dc6424e6bd0cff81fa42e9041"
+    },
+    {
+      "path": "analysis/bpr-f-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "63051b9a88741ac937f28f3d0e29702e2940c974e694c17fa32f0ccc8def45a9"
+    },
+    {
+      "path": "analysis/bpr-f-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "1ec4a60b031e49d42516bf564d99951460a0f247a88832c735b58cac6574162e"
+    },
+    {
+      "path": "analysis/bpr-i-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "d70fb3eb945f9726dc6b4d92147bb8cc85337931aeab46695808d65bda3440a3"
+    },
+    {
+      "path": "analysis/bpr-i-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "c13fbd36ed68ef886f2e21e046ac0fb4738ad129a21cfd274ae8b927d64f9b18"
+    },
+    {
+      "path": "analysis/bpr-s-rev0-retail-do-soft-reset-disassembly-cfg.json",
+      "sha256": "cc02225d5d4ba3cf59b8582e2df437b64659f391bcafc56736419d799fc94f25"
+    },
+    {
+      "path": "analysis/bpr-s-rev0-retail-do-soft-reset-disassembly-map.json",
+      "sha256": "50eab68d31a6ca9e2301877482ee8d52d390338d62bf96e858a3c2236d6b821e"
+    },
+    {
+      "path": "analysis/do-soft-reset-disassembly-summary.json",
+      "sha256": "749f2d1dbd3c2691726b7d92d90cc33d5b44b45a1a5e36c4e82f28d30fd8442f"
+    },
+    {
+      "path": "research/do-soft-reset-disassembly.md",
+      "sha256": "856e9f360a4e297f4031a14aa77ab7831d12b00afa7d47ecc986b29ce2b3e9eb"
+    },
+    {
+      "path": "tests/test_do_soft_reset_disassembly.py",
+      "sha256": "21c5d4dd3118adaa62f25c8e3a2a5122ca615538863be30702bfb0e3e854f51a"
+    }
+  ],
+  "raw_rom_bytes_included": false
+}

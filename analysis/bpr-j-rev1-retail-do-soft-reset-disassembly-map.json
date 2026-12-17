@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "axis": "Disassembly",
+  "target": {
+    "release": "bpr-j-rev1-retail",
+    "sha256": "cec5fc4dbe38cd8026bd6664a1a041d9dc91e8d4249bab04e7bde70c3cdf4e06"
+  },
+  "source": "src/do_soft_reset.s",
+  "source_sha256": "d0f8c25cba0e45ee530fa98bca193fd7a60d020810c4871d928d6181669c36aa",
+  "function": {
+    "name": "DoSoftReset",
+    "address": "0x080008D4",
+    "range_end_exclusive": "0x0800092C",
+    "variant": "no-rtc-preserve-sio",
+    "rom_code_range": {
+      "start_offset": 2260,
+      "end_offset_exclusive": 2348,
+      "length": 88,
+      "sha256": "85ae8827e824175d0355c4599f70894b8dc4a74e1c046ee2e47f7a894e7ba777",
+      "raw_bytes_published": false
+    },
+    "cfg": "analysis/bpr-j-rev1-retail-do-soft-reset-disassembly-cfg.json"
+  },
+  "calls": [
+    {
+      "name": "m4aSoundVSyncOff",
+      "source": "0x080008DC",
+      "target": "0x081C12A0"
+    },
+    {
+      "name": "ScanlineEffect_Stop",
+      "source": "0x080008E0",
+      "target": "0x080879D8"
+    },
+    {
+      "name": "SoftReset",
+      "source": "0x08000922",
+      "target": "0x081C72B0"
+    }
+  ],
+  "hardware_writes": {
+    "REG_IME": "0x04000208",
+    "dma_control_high": [
+      "0x040000C6",
+      "0x040000D2",
+      "0x040000DE"
+    ]
+  },
+  "behavior": {
+    "interrupt_master_enable": 0,
+    "dma_channels_stopped": [
+      1,
+      2,
+      3
+    ],
+    "rtc_protected": false,
+    "soft_reset_mask": "0xDF"
+  },
+  "origin_reference": false,
+  "naming_basis": {
+    "repository": "pret/pokefirered",
+    "commit": "037335f4c725d7c9aecdac87066f2002b4bd7e14",
+    "path": "src/main.c",
+    "match_kind": "Thumb call order, hardware addresses, DMA masks, and reset constant",
+    "raw_rom_bytes_published": false
+  },
+  "raw_rom_bytes_included": false
+}
